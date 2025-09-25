@@ -1,6 +1,6 @@
 {
   "name": "@jordandavila/tailwind-fluid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Figma-accurate fluid sizing utilities for Tailwind via clamp() and per-breakpoint scaling.",
   "license": "MIT",
   "author": "Jordan Davila",
