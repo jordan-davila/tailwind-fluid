@@ -1,0 +1,50 @@
+{
+  "name": "@jordandavila/tailwind-fluid",
+  "version": "0.1.0",
+  "description": "Figma-accurate fluid sizing utilities for Tailwind via clamp() and per-breakpoint scaling.",
+  "license": "MIT",
+  "author": "Jordan Davila",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jordandavila/tailwind-fluid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jordandavila/tailwind-fluid/issues"
+  },
+  "homepage": "https://github.com/jordandavila/tailwind-fluid#readme",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "tailwindcss": ">=3.3.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.10",
+    "tsup": "^8.1.0",
+    "typescript": "^5.6.2"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tailwindcss",
+    "plugin",
+    "fluid",
+    "typography",
+    "clamp",
+    "figma"
+  ]
+}

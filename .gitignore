@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+
+# misc
+*.pem
+*.xlsx
+.vscode
+.DS_Store
+
+# debug
+.cache
+*.log
+
+# local env files
+.env
