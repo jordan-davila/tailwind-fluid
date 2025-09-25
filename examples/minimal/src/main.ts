@@ -2,7 +2,7 @@ import './styles.css'
 
 const app = document.querySelector('#app')!
 app.innerHTML = `
-  <main class="mx-auto max-w-fluid-720 p-fluid-24 space-y-fluid-16">
+  <main class="mx-auto max-w-fluid-[720] p-fluid-24 space-y-fluid-16">
     <header class="space-y-fluid-12">
       <h1 class="text-fluid-38/58 leading-fluid-44/64">Tailwind Fluid Demo</h1>
       <p class="text-fluid-16/22 opacity-80">

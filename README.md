@@ -2,7 +2,7 @@
 # @jordandavila/tailwind-fluid
 
 Figma-accurate fluid sizing utilities for Tailwind via `clamp()` and per-breakpoint scaling.
-Provide a **`screens`** object and get semantic classes like `text-fluid-16`, `text-fluid-16/24`, `px-fluid-12`, `max-w-fluid-720`, etc.
+Provide a **`screens`** object and get semantic classes like `text-fluid-16`, `text-fluid-16/24`, `px-fluid-12`, `max-w-fluid-[720]`, etc.
 
 ## Install
 ```bash
@@ -45,7 +45,7 @@ export default {
   - `m-fluid-16`, `mx-fluid-12`, `my-fluid-20`
   - `gap-fluid-12`, `space-x-fluid-12`, `space-y-fluid-16`
 - **Sizing**
-  - `w-fluid-320`, `h-fluid-200`, `min-w-fluid-240`, `max-w-fluid-720`, etc.
+  - `w-fluid-320`, `h-fluid-200`, `min-w-fluid-240`, `max-w-fluid-[720]`, etc.
 - **Transforms**
   - `translate-x-fluid-8`, `translate-y-fluid-12`
 
@@ -63,23 +63,12 @@ interface FluidPluginOptions {
 
 ## Example
 ```html
-<h1 class="text-fluid-38/58 leading-fluid-44/64 max-w-fluid-720">
+<h1 class="text-fluid-38/58 leading-fluid-44/64 max-w-fluid-[720]">
   Fluid typography that matches Figma at each breakpoint
 </h1>
-<p class="text-fluid-16/22 mt-fluid-12 max-w-fluid-720 opacity-80">
+<p class="text-fluid-16/22 mt-fluid-12 max-w-fluid-[720] opacity-80">
   Scales between your min/max screens with `clamp()`, then locks to a fixed size at max.
 </p>
-```
-
-## TypeScript
-```ts
-import type { FluidPluginOptions } from '@jordandavila/tailwind-fluid'
-```
-
-## Build & publish
-```bash
-npm run build
-npm publish --access public
 ```
 
 ## License
